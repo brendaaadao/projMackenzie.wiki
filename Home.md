@@ -1,1 +1,1 @@
-Seja bem vindo a aplicação de validação de atestados!
+Seja bem vindo ao sistema de validação de atestados!
